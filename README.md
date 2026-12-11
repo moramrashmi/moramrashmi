@@ -62,3 +62,15 @@ Seshadri Rao Gudlavalleru Engineering College | 2023–2027
 ---
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=moramrashmi&show_icons=true&theme=tokyonight" height="165"/>
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=moramrashmi&layout=compact&theme=tokyonight" height="165"/>
+</p>
+
+## 🔥 GitHub Streak
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=moramrashmi&theme=tokyonight" />
+</p>
