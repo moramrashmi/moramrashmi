@@ -60,7 +60,6 @@ Seshadri Rao Gudlavalleru Engineering College | 2023–2027
 - Portfolio: https://portfolio-moramrashmi.vercel.app/
 
 ---
-
 ### 🌐 Connect With Me
 
 <p align="left">
@@ -70,7 +69,7 @@ Seshadri Rao Gudlavalleru Engineering College | 2023–2027
 <a href="https://github.com/moramrashmi" target="_blank">
 <img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
 </a>
-<a href="https://leetcode.com/u/moramrashmi/" target="_blank">
+<a href="https://leetcode.com/u/moram_rashmi/" target="_blank">
 <img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
 </a>
 </p>
