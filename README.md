@@ -50,13 +50,15 @@ Data Structures & Algorithms | Artificial Intelligence | Machine Learning | Full
 - **APSCHE – SmartBridge MERN Stack Internship**
 - **ADVERK – Cyber Security & Ethical Hacking Internship**
 
-## 🚀 Projects
+## 🚀 Featured Projects
 
-- **Life-Pulse** – Health-focused application project.
-- **Jarvis AI** – AI-based assistant project.
+- **Life-Pulse** – Health-focused application.
+- **Jarvis AI** – AI-based virtual assistant.
 - **Freelance Application** – MERN stack-based application.
 
-Explore more projects in my repositories below!
+Check out my repositories for more projects!
+
+
 
 ## 🎓 Education
 
