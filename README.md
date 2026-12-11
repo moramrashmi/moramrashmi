@@ -61,5 +61,21 @@ Seshadri Rao Gudlavalleru Engineering College | 2023–2027
 
 ---
 
+### 🌐 Connect With Me
+
+<p align="left">
+<a href="https://linkedin.com/in/rashmi-moram-8b1712288" target="_blank">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" />
+</a>
+<a href="https://github.com/moramrashmi" target="_blank">
+<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github" />
+</a>
+<a href="https://leetcode.com/u/moramrashmi/" target="_blank">
+<img src="https://img.shields.io/badge/LeetCode-Profile-orange?style=for-the-badge&logo=leetcode" />
+</a>
+</p>
+
+-----
+
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
 
