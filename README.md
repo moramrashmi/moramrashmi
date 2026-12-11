@@ -33,6 +33,17 @@ SQL | DBMS | Git | GitHub | VS Code
 
 Data Structures & Algorithms | Artificial Intelligence | Machine Learning | Full Stack Development
 
+------
+
+## 💻 Currently Working On
+
+- 🌱 Learning .NET Full Stack Development
+- 💡 Practicing Java and Data Structures & Algorithms
+- 🚀 Building projects and improving my development skills
+- 🎯 Preparing for software developer opportunities
+
+-----
+
 ## 💼 Internship Experience
 
 - **HCL – .NET Full Stack Training**
@@ -51,6 +62,15 @@ Explore more projects in my repositories below!
 
 **B.Tech – Artificial Intelligence & Data Science**  
 Seshadri Rao Gudlavalleru Engineering College | 2023–2027
+
+------
+## 👀 Profile Visitors
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=moramrashmi&label=Profile%20Views&color=blueviolet&style=flat" />
+</p>
+
+-----
 
 ## 🌐 Connect With Me
 
@@ -78,3 +98,21 @@ Seshadri Rao Gudlavalleru Engineering College | 2023–2027
 
 ⭐ Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
 
+
+## 🏆 GitHub Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=moramrashmi&theme=tokyonight&no-frame=true&row=1&column=6" />
+</p>
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=moramrashmi&theme=tokyo-night" width="100%"/>
+</p>
+
+
+## ✨ Favorite Quote
+
+> "Great things are done by a series of small things brought together." 
+> — Vincent van Gogh
